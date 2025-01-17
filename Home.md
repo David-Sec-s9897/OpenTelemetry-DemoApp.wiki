@@ -14,12 +14,6 @@ curl -X GET "https://api.example.com/users/123" \
 -H "Authorization: Bearer your_token_here" \
 -H "Content-Type: application/json"
 
-{
-  "id": 123,
-  "name": "John Doe",
-  "email": "john.doe@example.com"
-}
-
 
 ### 2. **Embed Code Snippets**
 You can use Markdown code blocks to embed snippets for programming languages or tools (like cURL) to demonstrate how to make API calls.
